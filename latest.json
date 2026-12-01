@@ -3,6 +3,7 @@
   "notes": "DentaFab Slicer 0.10.3",
   "pubDate": "2026-12-01",
   "platforms": {
-    "windows": { "url": "https://github.com/3bfab/dentafab-dist/releases/download/v0.10.3/DentaFab-Slicer-0.10.3-windows-amd64-setup.exe", "sha256": "03e17b04f7fc9683e6cb96d7fd7fefc387ee59aab5ee5054cee3137fa7043df5" }
+    "windows": { "url": "https://github.com/3bfab/dentafab-dist/releases/download/v0.10.3/DentaFab-Slicer-0.10.3-windows-amd64-setup.exe", "sha256": "03e17b04f7fc9683e6cb96d7fd7fefc387ee59aab5ee5054cee3137fa7043df5" },
+    "macos": { "url": "https://github.com/3bfab/dentafab-dist/releases/download/v0.10.3/DentaFab-Slicer-0.10.3-macos-arm64.dmg", "sha256": "b15ff3698285882334e9d91c7aa8391893524fead09989809d0d82010ebff7a3" }
   }
 }
