@@ -1,9 +1,8 @@
 {
-  "version": "1.0.0-rc.2",
-  "notes": "DentaFab Studio 1.0.0-rc.2",
+  "version": "1.0.0-rc.3",
+  "notes": "DentaFab Studio 1.0.0-rc.3",
   "pubDate": "2026-12-08",
   "platforms": {
-    "windows": { "url": "https://github.com/3bfab/dentafab-dist/releases/download/v1.0.0-rc.2/DentaFab-Studio-1.0.0-rc.2-windows-amd64-setup.exe", "sha256": "96176650fabba76a31c6ad3f326eb13602175ad335e679ec99f634ed396a8e95" },
-    "macos": { "url": "https://github.com/3bfab/dentafab-dist/releases/download/v1.0.0-rc.2/DentaFab-Studio-1.0.0-rc.2-macos-arm64.dmg", "sha256": "e529167913de5caaccd2e503b35d2f34b49c80e3ed1f7cf9ca9f5281615269f4" }
+    "windows": { "url": "https://github.com/3bfab/dentafab-dist/releases/download/v1.0.0-rc.3/DentaFab-Studio-1.0.0-rc.3-windows-amd64-setup.exe", "sha256": "bd4cbd9c269cc230e4ec02a4fdc07e2a65e3ccb34b243e7b3a418d263231ef86" }
   }
 }
